@@ -103,7 +103,7 @@ jobs:
               \"app_id\": \"${{ secrets.ONESIGNAL_APP_ID }}\",
               \"included_segments\": [\"All\"],
               \"headings\": {\"ja\": \"🐾 新しいラムネの記事だにゃ！\", \"en\": \"🐾 New Ramune post!\"},
-              \"contents\": {\"ja\": \"${POST_TITLE:-今日の可愛い一枚をチェック！}\", \"en\": \"${POST_TITLE:-Today's cute Ramune photo!}\"},
+              \"contents\": {\"ja\": \"${POST_TITLE:-今日の可愛い一枚をチェック！}\", \"en\": \"${POST_TITLE:-A cute photo of Ramune!}\"},
               \"url\": \"$POST_URL\",
               \"chrome_web_icon\": \"https://www.ramune-diary.com/favicon.ico\",
               \"firefox_icon\": \"https://www.ramune-diary.com/favicon.ico\"
